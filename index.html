@@ -6,6 +6,17 @@
 <title>عمر عبد العزيز — مطوّر مواقع وواجهات</title>
 <meta name="description" content="أعمال عمر عبد العزيز: سبعة مواقع منشورة، وثلاثة تطبيقات. تصميم وواجهة وكود، من الصفر.">
 <meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/brand/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-180.png">
+<meta property="og:image" content="assets/brand/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="عمر عبد العزيز — مطوّر مواقع وواجهات">
+<meta property="og:description" content="أعمال عمر عبد العزيز: سبعة مواقع منشورة، وثلاثة تطبيقات. تصميم وواجهة وكود، من الصفر.">
+
 <link rel="preload" href="assets/fonts/Amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -45,7 +56,9 @@ a{color:inherit;text-decoration:none}
 .hdr{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.72);backdrop-filter:blur(14px);
   border-bottom:1px solid var(--rule)}
 .hdr__in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:14px}
-.hdr__id{display:flex;align-items:baseline;gap:12px;min-width:0}
+.hdr__id{display:flex;align-items:center;gap:12px;min-width:0}
+.hdr__mark{width:34px;height:34px;border-radius:8px;display:block;flex:0 0 auto}
+.foot__mark{width:26px;height:26px;border-radius:7px;vertical-align:middle;margin-inline-end:8px}
 .hdr__name{font-family:var(--display);font-weight:700;font-size:21px;line-height:1}
 .hdr__role{color:var(--dim);font-size:12px;font-weight:300;white-space:nowrap}
 .nav{display:flex;align-items:center;gap:clamp(14px,2vw,30px);font-size:13px;color:var(--dim)}
@@ -195,6 +208,7 @@ a{color:inherit;text-decoration:none}
 <header class="hdr">
   <div class="wrap hdr__in">
     <div class="hdr__id">
+      <img class="hdr__mark" src="assets/brand/mark.svg" alt="" width="34" height="34" />
       <span class="hdr__name">عمر عبد العزيز</span>
       <span class="hdr__role">مطوّر مواقع وواجهات</span>
     </div>
@@ -418,7 +432,7 @@ a{color:inherit;text-decoration:none}
 
 <footer class="ftr">
   <div class="wrap ftr__in">
-    <span>© 2026 عمر عبد العزيز</span>
+    <span><img class="foot__mark" src="assets/brand/mark.svg" alt="" width="26" height="26">© 2026 عمر عبد العزيز</span>
     <span>مبني من الصفر، بلا قوالب.</span>
     <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">إلى الأعلى ↑</a>
   </div>
