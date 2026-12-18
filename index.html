@@ -162,6 +162,21 @@ a{color:inherit;text-decoration:none}
   .app:nth-child(even) .app__meta{grid-column:1}
 }
 
+/* studies / rebuilds */
+.studies{display:grid;grid-template-columns:1fr;gap:clamp(14px,1.6vw,20px);margin-top:clamp(44px,6vw,84px)}
+.study{display:grid;gap:6px;padding:clamp(20px,2.4vw,30px);border:1px solid var(--rule);border-radius:3px;
+  background:var(--ink2);transition:border-color .35s,transform .35s}
+.study:hover{border-color:var(--rule-2);transform:translateY(-2px)}
+.study__no{font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.22em;color:var(--amber)}
+.study__name{font-family:var(--display);font-weight:700;margin:0;line-height:1.15;font-size:clamp(22px,2.2vw,30px)}
+.study__desc{margin:6px 0 0;color:#c6c0b5;font-weight:300;font-size:clamp(14px,1.1vw,15.5px);line-height:1.8}
+.study__link{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:13px;font-weight:500;
+  color:var(--dim);border-bottom:1px solid var(--rule);padding-bottom:3px;width:max-content;
+  transition:color .35s,border-color .35s}
+.study:hover .study__link{color:var(--amber);border-color:var(--amber)}
+@media (min-width:700px){.studies{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1080px){.studies{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
 /* contact */
 .contact{padding-block:clamp(72px,10vw,150px)}
 .contact__in{border-top:1px solid var(--rule-2);padding-top:clamp(28px,4vw,54px);display:grid;grid-template-columns:1fr;gap:clamp(24px,3vw,40px)}
@@ -492,6 +507,71 @@ a{color:inherit;text-decoration:none}
         </div>
       </article>
 
+    </div>
+  </section>
+
+  <section class="sec wrap" id="studies">
+    <div class="sec__head">
+      <div class="sec__top"><span class="sec__no">03</span><span class="sec__lat">Studies / Rebuilds</span></div>
+      <h2 class="sec__title">دراسات إعادة بناء</h2>
+      <p class="sec__lede">هذه دراسات إعادة بناء لتصميم مواقع قائمة، نُفِّذت من الصور المرجعية لأغراض الدراسة. الشركات والعلامات ملك أصحابها.</p>
+    </div>
+
+    <div class="studies">
+      <a class="study" href="https://omarabdelaziz2.github.io/injaz/" target="_blank" rel="noopener">
+        <span class="study__no">01</span>
+        <h3 class="study__name">إنجاز</h3>
+        <p class="study__desc">منصة كورسات</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
+      <a class="study" href="https://omarabdelaziz2.github.io/rahhal/" target="_blank" rel="noopener">
+        <span class="study__no">02</span>
+        <h3 class="study__name">رحّال</h3>
+        <p class="study__desc">حجوزات سفر</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
+      <a class="study" href="https://omarabdelaziz2.github.io/studio/" target="_blank" rel="noopener">
+        <span class="study__no">03</span>
+        <h3 class="study__name">استوديو النور</h3>
+        <p class="study__desc">تصميم داخلي وإضاءة</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
+      <a class="study" href="https://omarabdelaziz2.github.io/taalim/" target="_blank" rel="noopener">
+        <span class="study__no">04</span>
+        <h3 class="study__name">تعليم</h3>
+        <p class="study__desc">معهد لغات وتقنية</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
+      <a class="study" href="https://omarabdelaziz2.github.io/umrah/" target="_blank" rel="noopener">
+        <span class="study__no">05</span>
+        <h3 class="study__name">مع طواف</h3>
+        <p class="study__desc">منصة عمرة</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
+      <a class="study" href="https://omarabdelaziz2.github.io/konoz/" target="_blank" rel="noopener">
+        <span class="study__no">06</span>
+        <h3 class="study__name">كنوز</h3>
+        <p class="study__desc">مخرج سينمائي</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
+      <a class="study" href="https://omarabdelaziz2.github.io/s9il/" target="_blank" rel="noopener">
+        <span class="study__no">07</span>
+        <h3 class="study__name">S9IL</h3>
+        <p class="study__desc">محمّصة قهوة مختصة</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
+      <a class="study" href="https://omarabdelaziz2.github.io/qomra/" target="_blank" rel="noopener">
+        <span class="study__no">08</span>
+        <h3 class="study__name">قمرة</h3>
+        <p class="study__desc">شركة إنتاج</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
+      <a class="study" href="https://omarabdelaziz2.github.io/darussalam/" target="_blank" rel="noopener">
+        <span class="study__no">09</span>
+        <h3 class="study__name">دار السلام</h3>
+        <p class="study__desc">متجر كتب إسلامية</p>
+        <span class="study__link">زيارة الدراسة <span class="ar">↗</span></span>
+      </a>
     </div>
   </section>
 
